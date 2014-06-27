@@ -1,0 +1,24 @@
+**Front end access and group equipment management permissions are set in the admin panel**
+***
+[Admin Panel](Admin Panel)
+***
+
+**Before a piece of equipment can be added to the system, it needs to have at least one category and at least one status created.**
+
+***
+
+[Adding New Category](Adding New Equipment Category)
+
+[Adding New Status](Adding New Status)
+
+[Adding New Equipment](Adding New Equipment)
+
+***
+
+[Assign Ticket to Equipment](Assign Ticket to Equipment)
+
+***
+
+[View Equipment Status and Ticket History](View Equipment Status and Ticket History)
+
+***
