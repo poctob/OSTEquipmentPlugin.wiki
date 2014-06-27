@@ -22,5 +22,5 @@ To enable front end access:
 1. From the admin panel, click on **Manage->Plugins**.
 2. Click the **Equipment Manager** plugin.
 3. Check the **Enable Frontend** plugin checkbox.
-4. Refer to the [Installation](wiki/Installation) page for a front end navigation fix.
+4. Refer to the [Installation](Installation) page for a front end navigation fix.
 ![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/ostickete1.png)
