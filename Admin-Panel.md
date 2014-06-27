@@ -9,14 +9,16 @@ To enable plugin:
 ![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/ostickete2.png)
 
 ***
-To enable staff panel access
+To enable staff panel access:
+
 1. From the admin panel, click on **Manage->Plugins**.
 2. Click the **Equipment Manager** plugin.
 3. Check the **Enable Backend** plugin checkbox.
 ![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/ostickete1.png)
 
 ***
-To enable front end access
+To enable front end access:
+
 1. From the admin panel, click on **Manage->Plugins**.
 2. Click the **Equipment Manager** plugin.
 3. Check the **Enable Frontend** plugin checkbox.
