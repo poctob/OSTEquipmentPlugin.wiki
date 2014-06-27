@@ -1,7 +1,8 @@
 **Before this plugin can be used, it has to enabled in the admin panel.**
 
 ***
-To enable plugin
+To enable plugin:
+
 1. From the admin panel, click on **Manage->Plugins**.
 2. Check the **Equipment Manager** plugin checkbox.
 3. Click **Enable** button
