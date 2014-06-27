@@ -1,4 +1,4 @@
-**Front end access and group equipment management permissions are set in the admin panel**
+**Frontend and staff panel access are set in the admin panel**
 ***
 [Admin Panel](Admin Panel)
 ***
