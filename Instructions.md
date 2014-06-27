@@ -1,4 +1,4 @@
-**Frontend and staff panel access are set in the admin panel**
+**Frontend and staff panel access are set in the admin panel.  Equipment form options are set there as well, you will need those if you want tickets to be associated with the equipment.**
 ***
 [Admin Panel](Admin Panel)
 ***
