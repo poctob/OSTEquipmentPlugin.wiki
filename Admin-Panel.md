@@ -2,19 +2,21 @@
 
 ***
 To enable plugin
-To enable client side equipment access.
-
-1. From the admin panel, click on **Settings->Equipment**.
-2. Check the **Enable Equipment** checkbox.
-3. If you would like for the users to see the equipment status and select equiment in the new ticket creation, check the **Enable Equipment, frontend** checkbox.
-4. Click **Save Changes** button
-![sreenshot1](http://www.xpresstek.net/projects/osticketequipment/img/equipment_settings2.png)
+1. From the admin panel, click on **Manage->Plugins**.
+2. Check the **Equipment Manager** plugin checkbox.
+3. Click **Enable** button
+![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/ostickete2.png)
 
 ***
+To enable staff panel access
+1. From the admin panel, click on **Manage->Plugins**.
+2. Click the **Equipment Manager** plugin.
+3. Check the **Enable Backend** plugin checkbox.
+![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/ostickete1.png)
 
-To assign group permissions to allow equipment management.
-
-1. From the admin panel, click on **Staff->Groups**.
-2. Click on the group name that you want to assign permissions to.
-3. Under the **Can Manage Equipment** label select **Yes** radio button and click **Save Changes** button.
-![sreenshot1](http://www.xpresstek.net/projects/osticketequipment/img/ost9.png)
+***
+To enable staff panel access
+1. From the admin panel, click on **Manage->Plugins**.
+2. Click the **Equipment Manager** plugin.
+3. Check the **Enable Backend** plugin checkbox.
+![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/ostickete1.png)
