@@ -1,7 +1,7 @@
-**Before this mod can be used, it has to enabled in the admin panel.  In addition, groups have to have permissions to manage equipment**
+**Before this plugin can be used, it has to enabled in the admin panel.**
 
 ***
-
+To enable plugin
 To enable client side equipment access.
 
 1. From the admin panel, click on **Settings->Equipment**.
