@@ -2,7 +2,7 @@
 
 1. Installation
 *  Unzip the archive into your (OSTicket Root)/include/plugins directory.
-*  Rename the folder (optional).
+*  Change the folder name to "equipment".
 *  Merge assets directory from (Plugin Root) into (OSTicket Root).
 *  Copy equipment_front directory from (Plugin Root) into (OSTicket Root)
 *  Merge images directory from (Plugin Root) into (OSTicket Root)
