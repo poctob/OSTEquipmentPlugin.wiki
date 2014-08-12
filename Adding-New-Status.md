@@ -1,15 +1,15 @@
-The equipment status signifies current state of the equipment item
-Equipment status page can be accessed through the staff panel.
-
-1. From the **Applications** menu link select **Equipment Status**.
-![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/ostickete4.png)
-2. Click on the **Add New Status** link in the top right corner.
-![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/ostickete5.png)
-3. The following fields are available on the next page:
+1. From the **Applications** menu link select **Equipment**.
+![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/Screenshot-4.png)
+2. Click on the **Status** in the top menu.
+2. The **Status** page should open.
+![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/Screenshot-6.png)
+3. From this page you can Add, View, Edit and Delete status items.
+4. Click on the **New** button to add a status.
+5. The following fields are available on the next page:
 * **Status Name:** - required, name of the status
-* **Image:** - an image may be associated with this status.  Normally this would be a color dot icon or something similar.  Image files should be placed into "your-osticket-root-folder/images/" directory.
-* **Color:** -status may have a color assigned to it.  This is a CSS based value, it can be either css supported color name (red, green, yellow, etc.), rgb specitication (ex: rgb(255,255,0)), or hex notation (ex:#FF0000).
-* **Baseline:** - Indicates if this is the default status.  When all equipment tickets are resolved, it will be restored to this status.  There should be only one status with this check, normally it would be a _Fully Operational_ or similar.
-* **Status Description:** - required, description of the status
-4. Fill out all required fields and click the **Add** button.
-![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/ostickete6.png)
+* **Status Image:** - image for the status
+* **Color:** - color associated with the status
+* **Default:** - if this is the default status
+* **Status description:** - description
+6. Fill out all required fields and click the **Save** button.
+![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/Screenshot-7.png)
