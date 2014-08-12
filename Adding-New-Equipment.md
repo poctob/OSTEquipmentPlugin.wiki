@@ -12,5 +12,5 @@
 * **Asset Id:** - required, unique user defined asset id
 * **Status:** - required
 * **User Defined Date:** - a user defined custom form can be used to add additional details to the equipment.  You can choose this form in the Admin Panel, under Manage->Plugins->Equipment Manager
-6. Fill out all required fields and click the **Add** button.
+6. Fill out all required fields and click the **Save** button.
 ![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/Screenshot-3.png)
