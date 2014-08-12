@@ -3,7 +3,7 @@
 2. Click on the **Equipment** in the top menu.
 2. The **Equipment** page should open.
 ![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/Screenshot-2.png)
-3. From this page you can Add, View, Edit and Delete categories.
+3. From this page you can Add, View, Edit and Delete equipment.
 4. Click on the **New** button to add a category.
 5. The following fields are available on the next page:
 * **Category:** - required
