@@ -11,7 +11,7 @@ Equipment category page can be accessed through the staff panel.
 5. The following fields are available on the next page:
 * **Category Type:** - required, category can be made either public or private.
 * **Category Name:** - required, name of the equipment category
-* **Category Description:** - , description of the category
+* **Category Description:** - description of the category
 * **Internal Notes:** - 
 6. Fill out all required fields and click the **Add** button.
 ![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/Screenshot-1.png)
