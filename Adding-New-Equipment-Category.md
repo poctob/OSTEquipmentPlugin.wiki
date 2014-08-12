@@ -1,6 +1,3 @@
-The equipment category management is virtually the same as the ticket category management.
-Equipment category page can be accessed through the staff panel.
-
 1. From the **Applications** menu link select **Equipment**.
 ![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/Screenshot-4.png)
 2. Click on the **Categories** in the top menu.
