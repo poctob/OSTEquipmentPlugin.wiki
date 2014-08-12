@@ -15,8 +15,8 @@ Following the status group link will display all equipment in with that status.
 **Back End**
 
 1. From the **Applications** menu link select **Equipment**.
-![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/ostickete4.png)
-
-2. Click on a category name which contains the equipment item.
-3. Click on an equipment item name to display its status, currently assigned tickets and ticket history.
-![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/ostickete17.png)
+![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/Screenshot-4.png)
+2. Click on the **Categories** or **Equipment** in the top menu.
+2. Click on a category name which contains the equipment item or the equipment item.
+3. Click **View/Edit** button to display its status, currently assigned tickets and ticket history.
+![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/Screenshot-10.png)
