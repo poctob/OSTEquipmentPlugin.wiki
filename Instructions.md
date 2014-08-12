@@ -14,6 +14,8 @@
 
 [Adding New Equipment](Adding New Equipment)
 
+[Adding Recurring Ticket](Adding Recurring Ticket)
+
 ***
 
 [Assign Ticket to Equipment](Assign Ticket to Equipment)
