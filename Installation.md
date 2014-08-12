@@ -4,6 +4,7 @@
 *  Unzip the archive into your (OSTicket Root)/include/plugins directory.
 *  **Copy [OSTicket root]/scp/apps/dispatcher.php to [OSTicket root]/scp/dispatcher.php.**
 *  To enable front-end menu link.  
+
 -Backup (OSTicket Root)/include/class.nav.php.  
 
 -Copy (Plugin Root)/ost_core/include/class.nav.php into (OSTicket Root)/include directory.
