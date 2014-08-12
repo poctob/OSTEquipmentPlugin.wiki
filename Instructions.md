@@ -6,7 +6,7 @@
 **Before a piece of equipment can be added to the system, it needs to have at least one category and at least one status created.**
 
 ***
-[Dashboard](Equipment Dashboard)
+[Equipment Dashboard](Dashboard)
 
 [Adding New Category](Adding New Equipment Category)
 
