@@ -10,5 +10,5 @@
 * **Category Name:** - required, name of the equipment category
 * **Category Description:** - description of the category
 * **Internal Notes:** - 
-6. Fill out all required fields and click the **Add** button.
+6. Fill out all required fields and click the **Save** button.
 ![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/Screenshot-1.png)
