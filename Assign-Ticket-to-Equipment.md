@@ -12,3 +12,6 @@ When you fill out new ticket, there are two optional fields under **Equipment:**
 **Back End**
 Virtually the same as the front end:
 ![sreenshot1](http://www.xpresstek.net/projects/ostequipmentplugin/ostickete15.png)
+
+
+To change the equipment a ticket is assigned to, edit the ticket then edit the equipment ID.
