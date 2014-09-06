@@ -8,5 +8,7 @@ OSTicket Equipment Wiki
 
 
 ***
+[MySQL hosted on Amazon RDS issues](wiki/MySQL-hosted-on-Amazon-RDS
+***
 
 [Contact](wiki/Contact)
