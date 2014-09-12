@@ -396,3 +396,15 @@ This is an uninstall hook.  It is called when plugin is being removed.
 ***
 
 This is basically all you need to start with a plugin.  Read on for more information on other features.
+
+**[Part 1 Getting Started](Plugin-Development-Part-1-Getting-Started)**
+
+**[Part 2 Configuration Page](Plugin-Development-Part-2-Configuration-Page)**
+
+**[Part 3  Plugin Class](Plugin-Development-Part-3--Plugin-Class)**
+
+**[Part 4  Staff Panel Links](Plugin-Development-Part-4--Staff-Panel-Links)**
+
+**[Part 5 Signals](Plugin-Development-Part-5-Signals)**
+
+**[Part 6 Dispatcher and Routing](Plugin-Development-Part-6-Dispatcher-and-Routing)**
