@@ -17,3 +17,5 @@ Please feel fee to ask any questions in comments.
 **[Part 1 Getting Started](Plugin-Development-Part-1-Getting-Started)**
 
 **[Part 2 Configuration Page](Plugin-Development-Part-2-Configuration-Page)**
+
+**[Part 3  Plugin Class](Plugin-Development-Part-3--Plugin-Class)**
