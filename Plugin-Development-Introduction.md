@@ -21,3 +21,5 @@ Please feel fee to ask any questions in comments.
 **[Part 3  Plugin Class](Plugin-Development-Part-3--Plugin-Class)**
 
 **[Part 4  Staff Panel Links](Plugin-Development-Part-4--Staff-Panel-Links)**
+
+**[Part 5 Signals](Plugin-Development-Part-5-Signals)**
