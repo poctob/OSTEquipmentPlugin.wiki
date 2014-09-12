@@ -397,6 +397,8 @@ This is an uninstall hook.  It is called when plugin is being removed.
 
 This is basically all you need to start with a plugin.  Read on for more information on other features.
 
+***
+
 **[Part 1 Getting Started](Plugin-Development-Part-1-Getting-Started)**
 
 **[Part 2 Configuration Page](Plugin-Development-Part-2-Configuration-Page)**
