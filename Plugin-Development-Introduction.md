@@ -1,6 +1,6 @@
 This is an unofficial blog describing adventures in the OSTicket Plugin development.  Since OSTicket Plugin system is undocumented, most of the information here was collected via reverse engineering and trial and error.  If there are any mistakes or something is not clear, please let me know in comments.
 
-This guide is based on the OSTicket version 1.9.2 official release that can be downloaded from here:
+This guide is based on the OSTicket version 1.9.3 official release that can be downloaded from here:
 
 [http://www.osticket.com/download](http://www.osticket.com/download)
 
