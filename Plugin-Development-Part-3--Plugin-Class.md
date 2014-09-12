@@ -363,6 +363,7 @@ This function creates menu entries in the Front User panel.  It calls static fun
 * Menu item name
 * URL of the menu item target.
 * Some undocumented array.  Only option that is known is iconclass - style sheet class name for the menu item icon.
+
 Actually Front User menu items will not show up due to the Issue 1070.
 
 ```php
