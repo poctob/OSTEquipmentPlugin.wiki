@@ -23,3 +23,5 @@ Please feel fee to ask any questions in comments.
 **[Part 4  Staff Panel Links](Plugin-Development-Part-4--Staff-Panel-Links)**
 
 **[Part 5 Signals](Plugin-Development-Part-5-Signals)**
+
+**[Part 6 Dispatcher and Routing](Plugin-Development-Part-6-Dispatcher-and-Routing)**
