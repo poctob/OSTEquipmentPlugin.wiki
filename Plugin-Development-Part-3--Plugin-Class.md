@@ -181,30 +181,43 @@ url_get ( '^(?P<url>.*)$', 'defaultAction' ) ) );
 
 Let's break it down line by line:
 
-[php]<link rel="stylesheet" href="../assets/default/css/theme_equipment.css" media="screen">[/php]
-OSTicket doesn't have any functionality to include your custom CSS files, so we have to do it here before any code. (GitHub Issue 1074).
-
-[php]require_once(INCLUDE_DIR . 'class.plugin.php');[/php]
+```php
+require_once(INCLUDE_DIR . 'class.plugin.php');
+```
 We inherit from Plugin class defined there.
 
-[php]require_once(INCLUDE_DIR . 'class.signal.php');[/php]
+```php
+require_once(INCLUDE_DIR . 'class.signal.php');
+```
 This class provides functionality for wiring into system generated signals.  More information on this class in the following post.
 
-[php]require_once(INCLUDE_DIR . 'class.app.php');[/php]
+```php
+require_once(INCLUDE_DIR . 'class.app.php');
+```
 This class lets us create customized menu items in the Admin, Staff and User areas.
 
-[php]require_once('config.php');[/php]
-This is our configuration class, we need to know what options have been selected by user.
+```php
+require_once('class.dispatcher.php');
+```
+This is our the dispatcher class, we need it to route calls from main OSTicket page to our plugin.
 
-[php]define('EQUIPMENT_TABLE',TABLE_PREFIX.'equipment');
-define('EQUIPMENT_CATEGORY_TABLE',TABLE_PREFIX.'equipment_category');
-define('EQUIPMENT_STATUS_TABLE',TABLE_PREFIX.'equipment_status');
-define('EQUIPMENT_TICKET_TABLE',TABLE_PREFIX.'equipment_ticket');
-define('PLUGINS_ROOT',INCLUDE_DIR.'plugins/');
-define('EQUIPMENT_PLUGIN_ROOT',PLUGINS_ROOT.'equipment/');
-define('EQUIPMENT_INCLUDE_DIR',EQUIPMENT_PLUGIN_ROOT.'include/');
-define('EQUIPMENT_STAFFINC_DIR',EQUIPMENT_INCLUDE_DIR.'staff/');
-define('EQUIPMENT_CLIENTINC_DIR',EQUIPMENT_INCLUDE_DIR.'client/');[/php]
+```php
+require_once('class.dynamic_forms.php');
+```
+Optional.  Used for the dynamic form framework.
+
+```php
+require_once('class.osticket.php');
+```
+Optional.  Access to OSTicket globals.
+
+```php
+define ( 'EQUIPMENT_PLUGIN_VERSION', '0.3' );
+
+define ( 'EQUIPMENT_TABLE', TABLE_PREFIX . 'equipment' );
+...
+define ( 'EQUIPMENT_CLIENTINC_DIR', EQUIPMENT_INCLUDE_DIR . 'client/' );
+```
 This is where we define our custom paths and variables.
 
 [php]require_once(EQUIPMENT_INCLUDE_DIR . 'class.equipment_install.php');[/php]
