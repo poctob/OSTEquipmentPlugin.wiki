@@ -14,4 +14,4 @@ The result of this guide is a conversion of the Equipment Management mod to plug
 
 Please feel fee to ask any questions in comments.
 
-**[Part 1 Getting Started](wiki/Part 1 Getting Started)**
+**[Part 1 Getting Started](wiki/Plugin-Development-Part-1-Getting-Started)**
