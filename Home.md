@@ -17,4 +17,4 @@ OSTicket Equipment Wiki
 ***
 OSTicket Plugin Devlopment guide
 ***
-[Part 1 Getting Started](wiki/Plugin_Development_Part_1_Getting_Started)
+[Inroduction](wiki/Plugin-Development-Introduction)
