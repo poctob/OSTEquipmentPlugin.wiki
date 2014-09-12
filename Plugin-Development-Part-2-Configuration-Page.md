@@ -70,6 +70,8 @@ function pre_save(&$config, &$errors)
 
 This function will be called when configuration is submitted by user. Any server-side validation or additional business logic for configuration processing should go here.
 
+***
+
 **[Part 1 Getting Started](Plugin-Development-Part-1-Getting-Started)**
 
 **[Part 2 Configuration Page](Plugin-Development-Part-2-Configuration-Page)**
