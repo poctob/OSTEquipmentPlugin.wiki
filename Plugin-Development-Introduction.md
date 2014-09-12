@@ -1,0 +1,17 @@
+This is an unofficial blog describing adventures in the OSTicket Plugin development.  Since OSTicket Plugin system is undocumented, most of the information here was collected via reverse engineering and trial and error.  If there are any mistakes or something is not clear, please let me know in comments.
+
+This guide is based on the OSTicket version 1.9.2 official release that can be downloaded from here:
+
+[http://www.osticket.com/download](http://www.osticket.com/download)
+
+The official OSTicket plugin repository is located here:
+
+[https://github.com/osTicket/core-plugins](https://github.com/osTicket/core-plugins)
+
+The result of this guide is a conversion of the Equipment Management mod to plugin format:
+
+[https://github.com/poctob/OSTEquipmentPlugin](https://github.com/poctob/OSTEquipmentPlugin)
+
+Please feel fee to ask any questions in comments.
+
+**[Part 1 Getting Started](wiki/Part 1 Getting Started)**
