@@ -113,3 +113,18 @@ This one is used to fetch JavaScript files, CSS and images from our plugin direc
 
 Once you finish populating URLs, you can make calls to your plugin pages like so:
 http://[OSTicketWebRoot]/scp/dispatcher.php/my_plugin/my_controller/arguments
+
+
+***
+
+**[Part 1 Getting Started](Plugin-Development-Part-1-Getting-Started)**
+
+**[Part 2 Configuration Page](Plugin-Development-Part-2-Configuration-Page)**
+
+**[Part 3  Plugin Class](Plugin-Development-Part-3--Plugin-Class)**
+
+**[Part 4  Staff Panel Links](Plugin-Development-Part-4--Staff-Panel-Links)**
+
+**[Part 5 Signals](Plugin-Development-Part-5-Signals)**
+
+**[Part 6 Dispatcher and Routing](Plugin-Development-Part-6-Dispatcher-and-Routing)**
