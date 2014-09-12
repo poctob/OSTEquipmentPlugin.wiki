@@ -37,6 +37,8 @@ statement is one that we are interested in, most of the items in the array are s
 
 line. This is what tells OSTicket the entry point to our plugin. The syntax is 'file name:class name', so in this case our class is EquipmentPlugin and it is defined in equipment.php.
 
+***
+
 **[Part 1 Getting Started](Plugin-Development-Part-1-Getting-Started)**
 
 **[Part 2 Configuration Page](Plugin-Development-Part-2-Configuration-Page)**
