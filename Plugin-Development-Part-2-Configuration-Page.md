@@ -7,7 +7,9 @@ config.php
 Here is a sample file:
 
 ```php
- new BooleanField(array(
+class EquipmentConfig extends PluginConfig{
+ function getOptions() {
+ return array(new BooleanField(array(
  'id' => 'equipment_backend_enable',
  'label' => 'Enable Backend',
  'configuration' => array(
