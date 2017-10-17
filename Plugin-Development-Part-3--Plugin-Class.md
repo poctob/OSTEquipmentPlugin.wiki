@@ -7,7 +7,50 @@ This is the meat and potatoes of your plugin.  In this class you should define a
 ```
 So we need create a new file named equipment.php and define new class within that file EquipmentPlugin.  EquipmentPlugin must extend Plugin class which is defined in [INSTALL_ROOT]/include/class.plugin.php file.
 
-So equipment plugin file looks like this:
+The least required for a plugin to function is roughly this:
+
+```php
+<?php
+ class EquipmentPlugin extends Plugin {
+	function bootstrap(){
+		// Now, what do we want to do? 
+		error_log("Hello Server logs, from our example Plugin!");
+	}
+ }
+```
+You can define a config class, however, if your plugin only does one thing, then the plugin enable/disable is the same as the checkbox, so you don't need it. If you do need to use the config, then you'll be wanting to read those values.
+
+```php
+<?php
+require_once ('config.php');// Ensure the config is loaded first
+
+ class EquipmentPlugin extends Plugin {
+
+	var $config_class = 'EquipmentConfig'; // Tell the plugin system how to find our config
+
+	function bootstrap(){
+		// Fetch the config from the parent Plugin class
+		$config = $this->getConfig();
+
+		// Fetch a booleanField value
+		$is_thing = $config->get('thing-name'); // php truthiness is in effect
+
+		// Fetch a textField value
+		$text = $config->get('text-thing'); // as text
+
+		// Fetch a ChoiceField value
+		$choice = $config->get('choice-thing');// as the key of the choice options
+
+		// Can also set options if necessary with $config->set('thing-name','new-value');
+	}
+ }
+```
+
+Next, you'll be wanting to connect to a [Signal](https://github.com/poctob/OSTEquipmentPlugin/wiki/Plugin-Development-Part-5-Signals), wait for osTicket to do something we were listening for, then get to work!
+
+
+
+The equipment plugin file looks like this: (Note: This doesn't work in 1.10, if you know how to get dispatcher working in 1.10, please, edit this).
 
 ```php
 <?php
