@@ -24,11 +24,18 @@ class EquipmentConfig extends PluginConfig{
         );
     }
 
+/// A chance to check the settings before saving
     function pre_save(&$config, &$errors) {
         global $msg;
 
+        if($config['equipment_frontend_enable'] == 1){
+                // Validate the settings ? 
+                $errors['err'] = 'Validation failed, invalid setting: "Equipment Frontent"'; // example only
+                return FALSE;
+        }
+
         if (!$errors) {
-            $msg = 'Configuration updated successfully';
+            $msg = 'Configuration updated successfully'; // This is the default, and doesn't need to be set.
         }
 
         return true;
@@ -50,7 +57,11 @@ The function `getOptions()` returns an array with the plugin configuration optio
 )),
 ```
 
-defines a configuration variable named `equipment_frontend_enable`, this variable will be represented by a checkbox with id `equipment_frontend_enable`, and label `Enable Frontend`.  The checkbox will have a description title `Client facing interface`.  The following is a list of class fields that are available, they are defined in `[INSTALL_ROOT]/include/class.forms.php`:
+defines a configuration variable named `equipment_frontend_enable`, this variable will be represented by a checkbox with id `equipment_frontend_enable`, and label `Enable Frontend`.  The checkbox will have a description title `Client facing interface`.  
+
+This data will be saved into the database TABLE_CONFIG namespaced for the plugin number (each time you install a plugin you increment the plugin number). So, this might be plugin.3 or plugin.44 as the namespace, but it means you can have as many plugins installed as you like, each calling $this->getConfig()->get('setting'); and have 'setting' be unique to all of them. You'll find the data either scalar stored or JSON encoded into the value field of the table.
+
+The following is a list of class fields that are available, they are defined in `[INSTALL_ROOT]/include/class.forms.php`:
 
 * `TextboxField` - text box
 * `TextareaField` - text area
@@ -66,6 +77,7 @@ function pre_save(&$config, &$errors)
 ```
 
 This function will be called when configuration is submitted by user. Any server-side validation or additional business logic for configuration processing should go here.
+To fail the checks, simply set an error message into the error's array: `$array['err'] = "Your message";` and return false from pre_save. 
 
 ***
 
