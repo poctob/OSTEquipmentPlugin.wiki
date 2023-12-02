@@ -11,7 +11,7 @@ plugin.php
 This file contains general description of the plugin.  Here is a sample file:
 
 ```php
-<php
+<?php
 set_include_path(get_include_path().PATH_SEPARATOR.dirname(__file__).'/include');
 return array(
  'xpresstek:equipment', # notrans
